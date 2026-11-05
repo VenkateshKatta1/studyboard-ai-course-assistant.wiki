@@ -1,17 +1,20 @@
-Welcome to the studyboard-ai-course-assistant wiki!
+# StudyBoard
+
+A personal multimodal study workspace by Venkatesh Katta.
+
+[Explore the interactive recorded demo](https://VenkateshKatta1.github.io/studyboard-ai-course-assistant/) or [open the source](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant). The walkthrough shows real Gemini/ADK outputs on authored sample material. The full backend runs locally with billing disabled.
+
+The maintained scope is a portfolio project. Earlier course requirements are retired and preserved in the repository archive.
+
 
 <!-- studyboard-pages -->
-## Project 2 pages
+## Project documentation
 
-- [Intro](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Intro)
-- [Description](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Description)
-- [Demonstration of Application working](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Demonstration-of-Application-working)
-- ["Google Database"](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/%22Google-Database%22)
-- [Code Styling and Comments](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Code-Styling-and-Comments)
-- [Code](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Code)
-- [Presentation (pdf) + YouTube Video](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Presentation-(pdf)-%2B-YouTube-Video)
-- [Analytics+Logging](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Analytics%2BLogging)
-- [proposal](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/proposal)
+- [Overview](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Overview)
+- [Architecture](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Architecture)
+- [Local Setup](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Local-Setup)
+- [Verification](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Verification)
+- [Optional Google Photos](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant/wiki/Optional-Google-Photos)
 
 [Source and setup guide](https://github.com/VenkateshKatta1/studyboard-ai-course-assistant)
 <!-- /studyboard-pages -->
